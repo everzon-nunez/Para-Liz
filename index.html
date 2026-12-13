@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#191427">
+<meta name="description" content="De Jhon para Liz, bajo el mismo cielo.">
+<title>Para Liz · Bajo el mismo cielo</title>
+<link rel="stylesheet" href="./css.stiles/style.css">
+<script src="./JS.app/script.js" defer></script>
+</head>
+<body>
+<main>
+    <section class="puerta" id="portada" aria-labelledby="titulo-portada">
+        <div class="ambiente-portada" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+            <i></i><i></i><i></i><i></i><i></i>
+        </div>
+        <div class="tarjeta">
+            <div class="monograma" aria-hidden="true">J <span>✦</span> L</div>
+            <p class="dedicatoria">De Jhon para Liz</p>
+            <h1 id="titulo-portada">Para ti, Liz</h1>
+            <p class="intro">Guardé una carta y un atardecer para nosotros.</p>
+            <form id="formulario">
+                <label for="clave">Nuestra fecha especial</label>
+                <input id="clave" type="password" inputmode="numeric" autocomplete="off"
+                    placeholder="••••••" required aria-describedby="error">
+                <p id="error" class="error" role="status" aria-live="polite"></p>
+                <button class="boton" type="submit" disabled>Descubrir el atardecer</button>
+            </form>
+        </div>
+    </section>
+
+    <section class="carta" id="carta" aria-labelledby="titulo-carta" hidden>
+        <div class="ambiente-carta" aria-hidden="true">
+            <span></span><span></span><span></span>
+        </div>
+        <div class="carta-interior">
+            <p class="dedicatoria">De Jhon para Liz</p>
+            <h1 id="titulo-carta" tabindex="-1">Bajo el mismo cielo</h1>
+            <p class="intro">Liz, preparé este pequeño espacio pensando en ti. Cuando te extraño, me gusta pensar que podemos mirar el mismo cielo. Quise guardar uno aquí para ti.</p>
+            <figure class="poema">
+                <div class="adorno-carta" aria-hidden="true"><span>✧</span></div>
+                <blockquote>
+                    <p>No te amo como si fueras rosa de sal, topacio<br>
+                    o flecha de claveles que propagan el fuego:<br>
+                    te amo como se aman ciertas cosas oscuras,<br>
+                    secretamente, entre la sombra y el alma.</p>
+                    <p>Te amo como la planta que no florece y lleva<br>
+                    dentro de sí, escondida, la luz de aquellas flores,<br>
+                    y gracias a tu amor vive oscuro en mi cuerpo<br>
+                    el apretado aroma que ascendió de la tierra.</p>
+                    <p>Te amo sin saber cómo, ni cuándo, ni de dónde,<br>
+                    te amo directamente sin problemas ni orgullo:<br>
+                    así te amo porque no sé amar de otra manera,</p>
+                    <p>sino así de este modo en que no soy ni eres,<br>
+                    tan cerca que tu mano sobre mi pecho es mía,<br>
+                    tan cerca que se cierran tus ojos con mi sueño.</p>
+                </blockquote>
+                <figcaption>— Pablo Neruda</figcaption>
+            </figure>
+            <p class="declaracion-amor">Y, sobre todo, te amo, Liz. ❤️</p>
+            <p class="firma">Con cariño,<br><span>Jhon</span></p>
+            <div class="acciones">
+                <button class="boton" id="abrir-atardecer" type="button">Volver al atardecer</button>
+                <button class="boton boton-secundario" id="musica" type="button" aria-pressed="false" hidden>Reproducir música</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="atardecer" id="atardecer" aria-labelledby="titulo-atardecer" hidden>
+        <div class="cielo" aria-hidden="true">
+            <canvas id="movimiento" class="movimiento"></canvas>
+        </div>
+        <canvas class="siluetas" id="siluetas" aria-hidden="true"></canvas>
+        <img class="pareja" id="pareja" alt="Dos jóvenes de cuerpo entero, tomados de la mano a orillas del mar.">
+        <header class="encabezado-atardecer">
+            <h1 class="titulo-atardecer" id="titulo-atardecer" tabindex="-1">Jhon y Liz</h1>
+            <p class="frase">Aunque estemos lejos, siempre podemos mirar el mismo cielo.</p>
+            <p class="invita-estrellas" id="invita-estrellas">Toca una estrella para leer un mensaje.</p>
+            <p class="estado-estrellas" id="estado-estrellas" role="status" aria-live="polite"></p>
+        </header>
+        <div id="estrellas" class="estrellas" role="group" aria-label="Estrellas con mensajes" aria-describedby="invita-estrellas"></div>
+        <div class="controles-cielo">
+            <button class="boton boton-secundario" id="leer-carta" type="button">Leer la carta</button>
+        </div>
+    </section>
+</main>
+
+<dialog id="mensaje" aria-labelledby="titulo-mensaje" aria-describedby="texto-mensaje">
+    <div class="adorno-carta" aria-hidden="true"><span>✧</span></div>
+    <h2 id="titulo-mensaje">Para ti, Liz</h2>
+    <p id="texto-mensaje"></p>
+    <form method="dialog"><button class="boton" autofocus>Cerrar mensaje</button></form>
+</dialog>
+
+</body>
+</html>
